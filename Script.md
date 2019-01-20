@@ -1,8 +1,5 @@
-# SCRIPT
-> _//notes: implement choice C in a later version._  
-
-
-
+# Adventure Cat Damion
+ 
 Damion is a cat. He is very fat, and doesn’t know what to do about that. 
 
 **CHOICES:**
@@ -62,4 +59,6 @@ His humans said, “Damion, we love you”. Damion meowed back to say he loves t
 
 Even though Damion is fat, he is a very good cat.
 
-### THE END
+### THE END  
+***
+_//notes: implement choice C in a later version._ 
