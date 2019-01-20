@@ -1,5 +1,3 @@
-# Meet the Team!  
-
 Katherine Mae Patenio [GitHub](https://github.com/kpatenio) [LinkedIn](https://www.linkedin.com/in/katherine-patenio/)  
 
 ***
