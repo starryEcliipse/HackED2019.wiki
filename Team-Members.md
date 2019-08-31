@@ -10,4 +10,4 @@ Amy Xiang [GitHub](https://github.com/amy-xiang) [LinkedIn](https://www.linkedin
 
 *** 
 
-Diane Boytang [GitHub](https://github.com/starryEcliipse) [LinkedIn](https://www.linkedin.com/in/starryecliipse/) 
+Diane B [GitHub](https://github.com/starryEcliipse) [LinkedIn](https://www.linkedin.com/in/starryecliipse/) 
