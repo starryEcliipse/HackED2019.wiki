@@ -2,7 +2,7 @@ Katherine Mae Patenio [GitHub](https://github.com/kpatenio) [LinkedIn](https://w
 
 ***
 
-Rex Xiang [GitHub](https://github.com/xiangxinyue) [LinkedIn](https://www.linkedin.com/in/xinyuexiang/)  
+Xinyue Xiang [GitHub](https://github.com/xiangxinyue) [LinkedIn](https://www.linkedin.com/in/xinyuexiang/)  
 
 *** 
 
